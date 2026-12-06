@@ -6,6 +6,10 @@ she thinks, she has a day when you're not looking.
 | ![Chat](screenshots/reveries-chat.png) | ![Mind](screenshots/reveries-mind.png) |
 | --- | --- |
 
+## Run it in your browser — no install
+
+Reveries is a single HTML file. Download **ocean.html** from this repo and open it in any modern browser — it runs, nothing to install, no account. The Android app below is just a thin wrapper around this same file.
+
 ## Install (Android)
 
 The easiest way: add our F-Droid repo and install from there — you get updates too.
