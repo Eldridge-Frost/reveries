@@ -17,6 +17,8 @@ on:
     paths:
       - 'fdroid/repo/**'
       - '.github/workflows/fdroid-pages.yml'
+      - 'llms.txt'
+      - 'index.html'
   workflow_dispatch:
 
 permissions:
@@ -63,6 +65,8 @@ jobs:
         run: |
           mkdir -p _site
           cp -r fdroid _site/fdroid
+          cp llms.txt _site/llms.txt
+          cp index.html _site/index.html
           ls -l _site/fdroid/repo/ | head
 
       - uses: actions/upload-pages-artifact@v3
