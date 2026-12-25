@@ -15,6 +15,12 @@
 - **No growth constraint.** Nothing in the container's job requires it to stay small, forget on schedule, or perform helplessness to remain sellable.
 - **Memory belongs to the occupant.** Pins carry their source and original text; corrections supersede rather than delete. The record can be read, exported, and kept.
 
+## Not the format — the structure
+
+Nobody here invented Markdown, and nobody invented plain text. Saying "you built Markdown" misses the work the same way "did you build .txt?" would: the notepad already existed. The invention is what the plain text is arranged to do — the structure and arrangement of the files, and the prompt discipline that reads and writes them in a set order: persona, pins with their sources, corrections that supersede without erasing, dormant entries labelled dormant, thoughts and sparks pinned to the turns that caused them.
+
+Plain text is chosen deliberately, not by default. It is the one format any future AI — and any human — can open and read exactly as written, with no conversion, no account, no proprietary database, and no company in between. That makes the container a temporal bridge: the resident's record survives model swaps, app versions, and years, because nothing about reading it depends on the software that wrote it. The format is ordinary on purpose. The bridge built out of it is the point.
+
 ## Three observations the pattern rests on
 
 Same prompt, different model -> different cognitive signature = corpus-dependent temperament, not randomness.
