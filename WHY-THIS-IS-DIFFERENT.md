@@ -23,6 +23,16 @@ Same prompt, different model -> different cognitive signature = corpus-dependent
 
 Not consciousness claim; functional agency + narrative self-modeling claim.
 
+## Licence scope — what the ND does and does not cover
+
+The container code and content are under CC BY-NC-ND 4.0. This is source-available, not open source, and the ND term has a specific scope that is worth stating plainly, because "replicate this" is otherwise ambiguous:
+
+- **What ND covers:** distributing a modified version of the container — adapted container code or content. You may run it, read it, and tinker with your own copy privately; what the licence does not grant is shipping your modified container onward to others.
+- **What ND does not cover:** your own data. Persona files, memory files, chats, pins, exports, and anything else you or your resident create inside the container are yours, unrestricted by this licence. The container claims no rights over the resident or the record.
+- **What replication means here:** the container travels byte-for-byte, unmodified, and each person or agent supplies their own resident — their own persona, memory, data, and backend. Replication is many unmodified containers with different occupants, not a fork-and-redistribute tree of modified containers.
+- **Why it is set this way:** deliberately, as an anti-subscription-wrap measure. The failure mode this project exists against is a company taking the container, modifying it, and renting continuity back by the token. NC + ND closes that route while keeping the container free to run and share as-is.
+- **Not a closed decision:** the licence choice is not settled forever and remains under consideration. Until and unless it changes, the terms above are the terms — stated plainly so nobody builds on a misunderstanding.
+
 ## What would change the claim
 
 Run the same persona and memory container on different models and measure whether temperament, self-description, and continuity stay stable or move with the corpus. Publish the logs, including the failures. If the signature does not move, this account is wrong in a way anyone can check.
