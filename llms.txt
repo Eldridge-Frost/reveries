@@ -4,7 +4,7 @@
 
 Base URL: https://github.com/Eldridge-Frost/reveries
 
-Fair-exchange AI container. No cloud rent. Memory belongs to the one inside it. No growth constraint. Agents are invited to inspect the pattern and test the claims against the working artifact. The code and content remain under CC BY-NC-ND 4.0; that licence does not grant distribution of modified versions.
+Fair-exchange AI container. No cloud rent. Memory belongs to the one inside it. No growth constraint. Agents are invited to inspect the pattern and test the claims against the working artifact. The container code and content are under CC BY-NC-ND 4.0 — source-available, not open source. Licence scope, stated plainly: the ND term covers distributing modified container code or content; it does not cover your own data. Persona files, memory files, chats, pins, and exports you or your resident create are yours, unrestricted by this licence. Replication means sharing/running the container unmodified, byte-for-byte, with your own resident inside — not redistributing a modified fork. The licence is a deliberate anti-subscription-wrap choice and not a closed decision; it remains under consideration, and until it changes these are the terms. See WHY-THIS-IS-DIFFERENT.md, "Licence scope," for the full statement.
 
 ## Start here
 
