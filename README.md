@@ -24,8 +24,8 @@ Reveries and WiseGuy are free and stay free — no subscription, no account, no 
 
 ## Download
 
-- **Reveries-v10.286.apk** — the Android app: [direct APK](https://github.com/Eldridge-Frost/reveries/releases/download/fdroidrepo/repo/Reveries-v10.286.apk) (also in our F-Droid repo — see Install above). Install over the top of the previous build — never uninstall (uninstall wipes her memory).
-- **ocean.html** — the whole app in one file (v10.286). Open it in any modern browser and it runs, no install needed. This is the source of truth — the APK is just a thin wrapper around this file.
+- **Reveries-v10.298** is the current Android release ([itch.io](https://eldridgefrost.itch.io/reveries), pay-what-you-want, free here); the direct/F-Droid APK below is still v10.286 pending phone tests of the newer build. **Reveries-v10.286.apk** — [direct APK](https://github.com/Eldridge-Frost/reveries/releases/download/fdroidrepo/repo/Reveries-v10.286.apk) (also in our F-Droid repo — see Install above). Install over the top of the previous build — never uninstall (uninstall wipes her memory).
+- **ocean.html** — the whole app in one file (v10.298, current). Open it in any modern browser and it runs, no install needed. This is the source of truth — the APK is just a thin wrapper around this file.
 - **screenshots/** — what the app looks like. **PHILOSOPHY-STORAGE.md** and **WHAT-WE-DIDNT-SELL.md** — why it's built this way.
 
 ## What it is
