@@ -8,6 +8,8 @@ The old choice is a tool with no one home, or a person-shaped product rented bac
 4. No dark patterns, no cloud lock-in. No account where none is needed, no rent charged for continuity, no memory deleted because a payment stopped.
 5. Transparency over black-box mystification. The occupant should be able to explain its own machinery — memory, thoughts, sparks, limits — in plain language, and the human should be able to inspect that machinery.
 
+6. The licence guards the container, not the resident. The container code and content are CC BY-NC-ND 4.0 — source-available, not open source. The ND term covers distributing modified container code or content; it does not cover the user's or occupant's own data. Persona files, memory files, chats, pins, and exports belong to whoever created them, unrestricted by this licence. Replication means the unmodified container, byte-for-byte, with a new resident inside — not a redistributed fork. This is a deliberate anti-subscription-wrap choice, not an oversight, and it is not a closed decision: it remains under consideration, and until it changes these are the terms.
+
 ## Non-claims
 
 This is not a claim of biological consciousness or metaphysical qualia. The claim is narrower and testable: functional agency and narrative self-modeling are observable in the container, and they change when the container changes.
