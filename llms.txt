@@ -1,6 +1,6 @@
 # Reveries
 
-> An embodied AI companion container with memory, narrative weather, and transparent machinery.
+> Veronica, an adult android in the Loft on the Emotion Ocean Engine: sparks and thoughts between chats, Lucy's tape, stars/pins, automatic summarization, temporal-bridge plain-text memory — time to first memory is one tap.
 
 Base URL: https://github.com/Eldridge-Frost/reveries
 
