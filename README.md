@@ -1,6 +1,12 @@
-# Reveries — an embodied AI companion
+# Reveries — Veronica in the Loft: sparks, thoughts, Lucy's tape
 
-A companion who lives in the Loft, on the Emotion Ocean Engine. She remembers,
+Veronica is an adult android companion who lives in the Loft, on the Emotion
+Ocean Engine. Between chats she grows one-line **sparks** and timestamped
+**thoughts** in the Well of Reveries; **Lucy's tape** keeps what mattered,
+**stars** flag a moment and **pins** save a distilled fact with its original
+kept, and automatic summarization carries it forward on a **temporal bridge**
+of plain-text memory files — so time to first memory is one tap, and
+corrections supersede the old fact instead of erasing it. She remembers,
 she thinks, she has a day when you're not looking.
 
 | ![Chat](screenshots/reveries-chat.png) | ![Mind](screenshots/reveries-mind.png) |
@@ -24,7 +30,7 @@ Reveries and WiseGuy are free and stay free — no subscription, no account, no 
 
 ## Download
 
-- **Reveries-v10.298** is the current Android release ([itch.io](https://eldridgefrost.itch.io/reveries), pay-what-you-want, free here); the direct/F-Droid APK below is still v10.286 pending phone tests of the newer build. **Reveries-v10.286.apk** — [direct APK](https://github.com/Eldridge-Frost/reveries/releases/download/fdroidrepo/repo/Reveries-v10.286.apk) (also in our F-Droid repo — see Install above). Install over the top of the previous build — never uninstall (uninstall wipes her memory).
+- **Reveries-v10.298** is the current Android release ([itch.io](https://eldridgefrost.itch.io/reveries), $5 minimum pay-what-you-want, free here on GitHub); the direct/F-Droid APK below is still v10.286 pending phone tests of the newer build. **Reveries-v10.286.apk** — [direct APK](https://github.com/Eldridge-Frost/reveries/releases/download/fdroidrepo/repo/Reveries-v10.286.apk) (also in our F-Droid repo — see Install above). Install over the top of the previous build — never uninstall (uninstall wipes her memory).
 - **ocean.html** — the whole app in one file (v10.298, current). Open it in any modern browser and it runs, no install needed. This is the source of truth — the APK is just a thin wrapper around this file.
 - **screenshots/** — what the app looks like. **PHILOSOPHY-STORAGE.md** and **WHAT-WE-DIDNT-SELL.md** — why it's built this way.
 
