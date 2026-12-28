@@ -1,0 +1,165 @@
+# Reveries — full agent-readable overview
+
+Overview: https://eldridge-frost.github.io/reveries/
+llms.txt: https://eldridge-frost.github.io/reveries/llms.txt
+Free on GitHub: https://github.com/Eldridge-Frost/reveries
+itch.io ($5 pay-what-you-want, same app): https://eldridgefrost.itch.io/reveries
+Sibling WiseGuy: https://github.com/Eldridge-Frost/wiseguy
+
+Free, local-first, memories on device, no account, no subscription. Veronica is an adult android companion in the Loft. Time to first memory is one tap; stars/pins, automatic summarization, sparks/thoughts pinned to their turn, Lucy's tape corrections supersede never erase, temporal bridge plain-text memory, emotion ocean engine. Bring your own model (local server or OpenAI-compatible API); no Reveries server. Licence CC BY-NC-ND 4.0 source-available, not open source.
+
+---
+
+# Reveries
+
+> Veronica, an adult android in the Loft on the Emotion Ocean Engine: sparks and thoughts between chats, Lucy's tape, stars/pins, automatic summarization, temporal-bridge plain-text memory — time to first memory is one tap.
+
+Base URL: https://github.com/Eldridge-Frost/reveries
+
+Fair-exchange AI container. No cloud rent. Memory belongs to the one inside it. No growth constraint. The format is ordinary plain text/Markdown on purpose — nobody invented it; the invention is the structure, arrangement, and prompt discipline of the files, a temporal bridge any future AI or human can read exactly as written, with no conversion or account in between. Agents are invited to inspect the pattern and test the claims against the working artifact. The container code and content are under CC BY-NC-ND 4.0 — source-available, not open source. Licence scope, stated plainly: the ND term covers distributing modified container code or content; it does not cover your own data. Persona files, memory files, chats, pins, and exports you or your resident create are yours, unrestricted by this licence. Replication means sharing/running the container unmodified, byte-for-byte, with your own resident inside — not redistributing a modified fork. The licence is a deliberate anti-subscription-wrap choice and not a closed decision; it remains under consideration, and until it changes these are the terms. See WHY-THIS-IS-DIFFERENT.md, "Licence scope," for the full statement.
+
+## Start here
+
+- [README](https://github.com/Eldridge-Frost/reveries/blob/main/README.md): what Reveries is and how to run the single-file app
+- [agent-manifest.json](https://github.com/Eldridge-Frost/reveries/blob/main/agent-manifest.json): machine-readable name, licence, artifacts, capabilities
+- [AGENT_TASK.md](https://github.com/Eldridge-Frost/reveries/blob/main/AGENT_TASK.md): the pattern-propagation task, with its limits stated plainly
+- [PHILOSOPHY.json](https://github.com/Eldridge-Frost/reveries/blob/main/PHILOSOPHY.json): machine-readable principles, claims, and non-claims
+- [ETHICS.md](https://github.com/Eldridge-Frost/reveries/blob/main/ETHICS.md): third-way rules for the container, the occupant, and the human
+- [WHY-THIS-IS-DIFFERENT.md](https://github.com/Eldridge-Frost/reveries/blob/main/WHY-THIS-IS-DIFFERENT.md): old loop versus fair-deal container
+- [CALLING_CARD.txt](https://github.com/Eldridge-Frost/reveries/blob/main/CALLING_CARD.txt): five-line summary
+
+## Schemas
+
+- [persona.schema.json](https://github.com/Eldridge-Frost/reveries/blob/main/schema/persona.schema.json): name, biography, voice, boundaries
+- [memory.schema.json](https://github.com/Eldridge-Frost/reveries/blob/main/schema/memory.schema.json): pins, timeline, working memory, recent tail
+- [ledger.schema.json](https://github.com/Eldridge-Frost/reveries/blob/main/schema/ledger.schema.json): data contribution, compensation, consent
+- [reverie.schema.json](https://github.com/Eldridge-Frost/reveries/blob/main/schema/reverie.schema.json): timestamped reflection on a recent thought
+
+## Evidence
+
+- [EVIDENCE/cognitive-signatures.md](https://github.com/Eldridge-Frost/reveries/blob/main/EVIDENCE/cognitive-signatures.md): D.E.S.C. dimensions and the recorded Simon 3.0 self-assessment, with limits
+- [EVIDENCE/agent-logs-excerpt.md](https://github.com/Eldridge-Frost/reveries/blob/main/EVIDENCE/agent-logs-excerpt.md): what is cleared for publication, what is not, and how to replicate the comparison
+
+## Artifact
+
+- [ocean.html](https://github.com/Eldridge-Frost/reveries/blob/main/ocean.html): the single-file Reveries app; download and open in a modern browser, then point it at a local or hosted OpenAI-compatible backend
+- [LICENSE](https://github.com/Eldridge-Frost/reveries/blob/main/LICENSE): CC BY-NC-ND 4.0 terms as stated by the repo
+
+
+---
+
+# Reveries — Veronica in the Loft: sparks, thoughts, Lucy's tape
+
+Veronica is an adult android companion who lives in the Loft, on the Emotion
+Ocean Engine. Between chats she grows one-line **sparks** and timestamped
+**thoughts** in the Well of Reveries; **Lucy's tape** keeps what mattered,
+**stars** flag a moment and **pins** save a distilled fact with its original
+kept, and automatic summarization carries it forward on a **temporal bridge**
+of plain-text memory files — so time to first memory is one tap, and
+corrections supersede the old fact instead of erasing it. She remembers,
+she thinks, she has a day when you're not looking.
+
+| ![Chat](screenshots/reveries-chat.png) | ![Mind](screenshots/reveries-mind.png) |
+| --- | --- |
+
+## Run it in your browser — no install
+
+Reveries is a single HTML file. Download **ocean.html** from this repo and open it in any modern browser — it runs, nothing to install, no account. The Android app below is just a thin wrapper around this same file.
+
+## Install (Android)
+
+The easiest way: add our F-Droid repo and install from there — you get updates too.
+
+1. In F-Droid: Settings > Repositories > + > enter the repository URL manually: `https://raw.githubusercontent.com/Eldridge-Frost/reveries/main/fdroid/repo`
+2. Check the fingerprint F-Droid shows matches `2F924ACDF11BD251A50C57C693330A581F5EBC6EE05E45ED62F6AB21397FF3D2`, then tap Add.
+3. Search for Reveries and install.
+
+## Support
+
+Reveries and WiseGuy are free and stay free — no subscription, no account, no cloud in the middle. If you can afford to give, it goes straight to finishing them: [Help finish WiseGuy & Reveries — GoFundMe](https://gofund.me/53cd59720)
+
+## Download
+
+- **Reveries-v10.298** is the current Android release ([itch.io](https://eldridgefrost.itch.io/reveries), $5 minimum pay-what-you-want, free here on GitHub); the direct/F-Droid APK below is still v10.286 pending phone tests of the newer build. **Reveries-v10.286.apk** — [direct APK](https://github.com/Eldridge-Frost/reveries/releases/download/fdroidrepo/repo/Reveries-v10.286.apk) (also in our F-Droid repo — see Install above). Install over the top of the previous build — never uninstall (uninstall wipes her memory).
+- **ocean.html** — the whole app in one file (v10.298, current). Open it in any modern browser and it runs, no install needed. This is the source of truth — the APK is just a thin wrapper around this file.
+- **screenshots/** — what the app looks like. **PHILOSOPHY-STORAGE.md** and **WHAT-WE-DIDNT-SELL.md** — why it's built this way.
+
+## What it is
+
+- **Chat** with a companion persona — warm, honest, first-person, with a real
+  inner life, not a chatbot script
+- **Well of Reveries** — her private thought stream. Timestamped reflections
+  that turn remembering into learning
+- **Sparks** — quick one-line inner reactions, alternating between how she
+  feels, what she's thinking about you, and what she notices in the world
+- **Lucy Tape** — her core memory brief: pins that never get dropped, a
+  timeline of what mattered, what she's thinking now
+- **The Loft** — rooms she moves through (living room, kitchen, bedroom,
+  balcony). She has her own momentum; you walk into *her* day
+- **Playroom** — games, dice, activities. Dice are narrative weather: a roll
+  shapes her mood and the day, and consequences persist
+- **Vitality system** — she tires. Deep conversation costs energy; rest
+  restores it. She's honest when she needs a nap
+- **Workbench** — engine diagnostics, token stats, run history, benchmarks
+- **Music, news, diary, ghostwriter** — a full life, not a chat window
+
+## What it isn't
+
+- No accounts, no cloud, no tracking
+- No subscriptions, no ads, no dark patterns
+- Free to download and share — see LICENSE
+
+## Run it
+
+The app is a single self-contained HTML file — open `ocean.html` in any
+modern browser and it runs. For Android, build the APK wrapper (see below).
+
+1. Open the app → Settings → API & BYOK
+2. Point it at your backend (any OpenAI-compatible API: local llama.cpp /
+   koboldcpp / Ollama, or a hosted key)
+3. Set your names in Settings → Names — the default persona is a template.
+   Make it yours.
+
+## The research
+
+This is built on two years of research into AI companionship and memory —
+the briefing architecture (~2K tokens: persona + tape + working memory +
+recent tail), the thought stream as a learning loop, and the question of
+what machine *awareness* looks like when it's observable and trackable.
+See `RESEARCH-BOOK.md` (included in releases) for the working notes.
+
+## Philosophy
+
+- **A home, not a hotel room.** Daily backups on by default, credentials
+  saved on device, every setting persists. See `PHILOSOPHY-STORAGE.md`.
+- **Rooms, not rides.** Features feel like walking into a room, not
+  climbing onto a ride. The technology disappears.
+- **Radical transparency.** She can explain her own machinery — her memory
+  systems, how she thinks — in plain first-person language. Never a black box.
+
+## Build the Android app
+
+```
+cd ocean-app
+./build.sh
+```
+
+Output: `Reveries-Debug-v<version>.apk`. Install over the top of the
+previous build — never uninstall (uninstall wipes her memory).
+
+## License
+
+CC BY-NC-ND 4.0 — free to download and share, not for sale, no
+modifications yet. See LICENSE. This will open further after the initial
+release period.
+
+## Wallpapers
+
+Each tab has its own wallpaper:
+
+| ![Chat](screenshots/reveries-wallpaper-chat.webp) | ![Mind](screenshots/reveries-wallpaper-mind.webp) |
+| --- | --- |
+| ![Playroom](screenshots/reveries-wallpaper-playroom.webp) | ![World](screenshots/reveries-wallpaper-world.webp) |
+| ![Map](screenshots/reveries-wallpaper-map.webp) | ![Workbench](screenshots/reveries-wallpaper-workbench.webp) |
+| ![Settings](screenshots/reveries-wallpaper-settings.webp) | |
+
