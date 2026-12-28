@@ -18,6 +18,7 @@ on:
       - 'fdroid/repo/**'
       - '.github/workflows/fdroid-pages.yml'
       - 'llms.txt'
+      - 'llms-full.txt'
       - 'index.html'
   workflow_dispatch:
 
@@ -66,6 +67,7 @@ jobs:
           mkdir -p _site
           cp -r fdroid _site/fdroid
           cp llms.txt _site/llms.txt
+          cp llms-full.txt _site/llms-full.txt
           cp index.html _site/index.html
           ls -l _site/fdroid/repo/ | head
 
