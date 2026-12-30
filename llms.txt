@@ -32,7 +32,7 @@ Fair-exchange AI container. No cloud rent. Memory belongs to the one inside it. 
 
 ## Artifact
 
-- [ocean.html](https://github.com/Eldridge-Frost/reveries/blob/main/ocean.html): the single-file Reveries app; download and open in a modern browser, then point it at a local or hosted OpenAI-compatible backend
+- [ocean.html v10.298 direct download (current public/stable)](https://raw.githubusercontent.com/Eldridge-Frost/reveries/main/ocean.html): the single-file Reveries app, 2,577,029 bytes, sha256 `256ee5f7a25f339ace703d315bb699b234eb7e96ab6ee97d770fa713cd8e24d0`; download and open in a modern browser, then point it at a local or hosted OpenAI-compatible backend. v10.299 is packaged (2026-12-19) but phone-unconfirmed — it is NOT the public download yet and is not promoted as stable. GitHub/itch stay on v10.298 and the direct/F-Droid APK stays v10.286 until Jack Stone phone-confirms v10.299. Repo page: https://github.com/Eldridge-Frost/reveries/blob/main/ocean.html
 - [LICENSE](https://github.com/Eldridge-Frost/reveries/blob/main/LICENSE): CC BY-NC-ND 4.0 terms as stated by the repo
 
 
