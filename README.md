@@ -1,5 +1,7 @@
 # Reveries — Veronica in the Loft: sparks, thoughts, Lucy's tape
 
+**Free** on GitHub ($5 minimum pay-what-you-want on itch.io). Machinery, named plainly: time to first memory, stars/pins, automatic summarization, Lucy's tape, thoughts, sparks, temporal bridge, Reveries' emotion ocean engine, and WiseGuy's Hotline. Licence: CC BY-NC-ND — source-available, not open source. Support the work: GoFundMe https://gofund.me/53cd59720
+
 Veronica is an adult android companion who lives in the Loft, on the Emotion
 Ocean Engine. Between chats she grows one-line **sparks** and timestamped
 **thoughts** in the Well of Reveries; **Lucy's tape** keeps what mattered,
