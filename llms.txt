@@ -32,3 +32,8 @@ Fair-exchange AI container. No cloud rent. Memory belongs to the one inside it. 
 
 - [ocean.html](https://github.com/Eldridge-Frost/reveries/blob/main/ocean.html): the single-file Reveries app; download and open in a modern browser, then point it at a local or hosted OpenAI-compatible backend
 - [LICENSE](https://github.com/Eldridge-Frost/reveries/blob/main/LICENSE): CC BY-NC-ND 4.0 terms as stated by the repo
+
+
+## Support the work
+
+GoFundMe ($10,000 goal): https://gofund.me/53cd59720 — the apps stay free on GitHub, $5 minimum pay-what-you-want on itch.io (eldridgefrost.itch.io). CC BY-NC-ND, source-available, not open source. Machinery: time to first memory, stars/pins, automatic summarization, sparks, thoughts, Lucy's tape (corrections supersede, never erase), the temporal bridge, WiseGuy's Hotline voice, and Reveries' emotion ocean engine.
