@@ -16,7 +16,7 @@ she thinks, she has a day when you're not looking.
 
 ## Run it in your browser — no install
 
-Reveries is a single HTML file. Download **ocean.html** from this repo and open it in any modern browser — it runs, nothing to install, no account. The Android app below is just a thin wrapper around this same file.
+Reveries is a single HTML file. Download [**ocean.html v10.298 — direct download, current public/stable**](https://raw.githubusercontent.com/Eldridge-Frost/reveries/main/ocean.html) and open it in any modern browser — it runs, nothing to install, no account. The Android app below is just a thin wrapper around this same file. v10.299 is packaged (2026-12-19) but phone-unconfirmed — it is NOT the public download yet and is not promoted as stable. GitHub/itch stay on v10.298 and the direct/F-Droid APK stays v10.286 until Jack Stone phone-confirms v10.299.
 
 ## Install (Android)
 
@@ -33,7 +33,8 @@ Reveries and WiseGuy are free and stay free — no subscription, no account, no 
 ## Download
 
 - **Reveries-v10.298** is the current Android release ([itch.io](https://eldridgefrost.itch.io/reveries), $5 minimum pay-what-you-want, free here on GitHub); the direct/F-Droid APK below is still v10.286 pending phone tests of the newer build. **Reveries-v10.286.apk** — [direct APK](https://github.com/Eldridge-Frost/reveries/releases/download/fdroidrepo/repo/Reveries-v10.286.apk) (also in our F-Droid repo — see Install above). Install over the top of the previous build — never uninstall (uninstall wipes her memory).
-- **ocean.html** — the whole app in one file (v10.298, current). Open it in any modern browser and it runs, no install needed. This is the source of truth — the APK is just a thin wrapper around this file.
+- [**ocean.html v10.298 — direct download (current public/stable)**](https://raw.githubusercontent.com/Eldridge-Frost/reveries/main/ocean.html) — the whole app in one file, 2,577,029 bytes, sha256 `256ee5f7a25f339ace703d315bb699b234eb7e96ab6ee97d770fa713cd8e24d0`. Open it in any modern browser and it runs, no install needed. This is the source of truth — the APK is just a thin wrapper around this file.
+- **v10.299 — packaged, phone-unconfirmed, not yet public:** v10.299 is packaged (2026-12-19) but phone-unconfirmed — it is NOT the public download yet and is not promoted as stable. GitHub/itch stay on v10.298 and the direct/F-Droid APK stays v10.286 until Jack Stone phone-confirms v10.299.
 - **screenshots/** — what the app looks like. **PHILOSOPHY-STORAGE.md** and **WHAT-WE-DIDNT-SELL.md** — why it's built this way.
 
 ## What it is
